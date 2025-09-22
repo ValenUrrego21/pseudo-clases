@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pseudoclases</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+      .borde {
+        border: 2px solid black;
+        margin-bottom: 10px;
+        text-align: center;
+      }
+      .cambio:hover {
+        background-color: red;
+        color: aqua;
+        font-weight: bold;
+        height: 200px;
+      }
+      .select {
+       margin: 8px;
+      }
+      input:checked + label {
+        color: red;
+      }
+      input[type="radio"]:checked {
+        box-shadow: 0 0 0 3px orange;
+      }
+      input[type="checkbox"]:checked {
+        box-shadow: 0 0 0 3px hotpink;
+      }
+      option:checked {
+        box-shadow: 0 0 0 3px lime;
+        color: red;
+      }
+      
+      /*este es del de focus*/
+      .red-input:focus {
+        background: yellow;
+        color: red;
+      }
+
+      .blue-input:focus {
+        background: yellow;
+        color: blue;
+      }
+
+
+    </style>
+  </head>
+  <body>
+    <h1>Pseudoclases</h1>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-4 borde">
+          <h2>Pseudoclases hover</h2>
+          <a href="" class="btn btn-primary cambio">Soy boton</a> 
+        </div>
+
+
+        <div class="col-4 borde" class="select">
+          <h2>Pseudoclases checked</h2>
+          <input type="radio" name="my-input" id="yes" />
+            <label for="yes">Yes</label>
+          <input type="radio" name="my-input" id="no" />
+            <label for="no">No</label>
+          <select name="my-select" id="fruit">
+            <option value="opt1">Rock</option>
+            <option value="opt2">Pop</option>
+            <option value="opt3">Carranga</option>
+          </select>
+        </div>
+
+
+        <div class="col-4 borde">
+          <h2>Pseudoclases default</h2>
+            <input type="radio" name="season" id="spring" />
+            <label for="spring">Rcok</label>
+
+            <input type="radio" name="season" id="summer" checked />
+            <label for="summer">Pop</label>
+
+            <input type="radio" name="season" id="fall" />
+            <label for="fall">Carranga</label>
+
+            <input type="radio" name="season" id="winter" />
+            <label for="winter">Boleros</label>
+        </div>
+
+
+        <div class="col-4 borde">
+          <h2>Pseudoclases focus</h2>
+               <input
+            class="red-input"
+            value="Pop" /><br />
+          <input class="blue-input" value="Rock" />
+        </div>
+
+
+        <div class="col-4 borde">
+          <h2>Pseudoclases indeterminate</h2>
+            <input type="checkbox" id="checkbox" />
+            <label for="checkbox">me gusta el pop</label>
+
+            <input type="radio" id="radio" />
+            <label for="radio">me gusta el rock</label>
+        </div>
+
+
+        <div class="col-4 borde">
+          <h2>Pseudoclases</h2>
+                    <a href="" class="btn btn-primary cambio">opción 1</a> 
+        </div>
+        <div class="col-4 borde">
+          <h2>Pseudoclases</h2>
+                    <a href="" class="btn btn-primary cambio">opción 1</a> 
+        </div>
+        <div class="col-4 borde">
+          <h2>Pseudoclases</h2>
+                    <a href="" class="btn btn-primary cambio">opción 1</a> 
+        </div>
+        <div class="col-4 borde">
+          <h2>Pseudoclases</h2>
+                    <a href="" class="btn btn-primary cambio">opción 1</a> 
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
