@@ -46,6 +46,90 @@
       }
 
 
+input:enabled {
+  color: #2b2;
+}
+
+input:disabled {
+  color: #aaa;
+}
+
+/*ESTE ES EL CSS DE IMPUT, DEL ITEM 7*/
+input:invalid {
+  background-color: pink;
+}
+input:invalid {
+  background-color: #ffdddd;
+}
+
+form:invalid {
+  border: 5px solid #ffdddd;
+}
+
+input:valid {
+  background-color: #ddffdd;
+}
+
+form:valid {
+  border: 5px solid #ddffdd;
+}
+
+input:required {
+  border-color: #800000;
+  border-width: 3px;
+}
+
+input:required:invalid {
+  border-color: #c00000;
+}
+
+/*ESTE ES EL ITEM 8 DE FUERA DE RANGO (OUT-OF-RANGE)*/
+li {
+  list-style: none;
+  margin-bottom: 1em;
+}
+
+input {
+  border: 1px solid black;
+}
+
+input:in-range {
+  background-color: rgba(0, 255, 0, 0.25);
+}
+
+input:out-of-range {
+  background-color: rgba(255, 0, 0, 0.25);
+  border: 2px solid red;
+}
+
+input:in-range + label::after {
+  content: "bien.";
+}
+
+input:out-of-range + label::after {
+  content: "¡fuera de rango!";
+}
+
+/*AQUI INICIA EL FULLSCREN ITEM 9*/
+#fullscreen:fullscreen {
+  padding: 42px;
+  background-color: pink;
+  border: 2px solid #f00;
+  font-size: 200%;
+}
+
+#fullscreen:fullscreen > h1 {
+  color: red;
+}
+
+#fullscreen:fullscreen > p {
+  color: darkred;
+}
+
+#fullscreen:fullscreen > button {
+  display: none;
+}
+
     </style>
   </head>
   <body>
@@ -108,20 +192,59 @@
 
 
         <div class="col-4 borde">
-          <h2>Pseudoclases</h2>
-                    <a href="" class="btn btn-primary cambio">opción 1</a> 
-        </div>
+          <h2>Pseudoclases enabled</h2>
+            <form action="url_of_form">
+              <label for="FirstField">Primer campo (habilidato):</label>
+              <input type="text" id="FirstField" value="Lorem" /><br />
+              <label for="SecondField">Segundo campo (deshabilitado):</label>
+              <input type="text" id="SecondField" value="Ipsum" disabled="disabled" /><br />
+              <input type="button" value="Enviar" />
+            </form>        
+          </div>
+
+
         <div class="col-4 borde">
-          <h2>Pseudoclases</h2>
-                    <a href="" class="btn btn-primary cambio">opción 1</a> 
+          <h2>Pseudoclases invalid</h2>
+          <form>
+            <label for="url_input">Ingresa una URL:</label>
+            <input type="url" id="url_input" />
+            <br />
+            <br />
+            <label for="email_input"
+              >Introduzca una dirección de correo electrónico:</label
+            >
+            <input type="email" id="email_input" required />
+          </form>
         </div>
+
+
         <div class="col-4 borde">
-          <h2>Pseudoclases</h2>
-                    <a href="" class="btn btn-primary cambio">opción 1</a> 
-        </div>
+          <h2>Pseudoclases out-of-range</h2>
+            <form action="" id="form1">
+              <ul>
+                Los valores entre 1 y 10 son válidos.
+                <li>
+                  <input
+                    id="value1"
+                    name="value1"
+                    type="number"
+                    placeholder="1 a 10"
+                    min="1"
+                    max="10"
+                    value="12" />
+                  <label for="value1">Tu valor esta </label>
+                </li>
+              </ul>
+            </form>        
+          </div>
         <div class="col-4 borde">
-          <h2>Pseudoclases</h2>
-                    <a href="" class="btn btn-primary cambio">opción 1</a> 
+         <div id="fullscreen">
+          <h1>Pseudoclases :fullscreen</h1>
+          <p>
+            Este texto se pondrá grande y rojo cuando el navegador esté en modo de
+            pantalla completa.
+          </p>
+          <button id="fullscreen-button">Entrar en pantalla completa</button>
         </div>
       </div>
     </div>
